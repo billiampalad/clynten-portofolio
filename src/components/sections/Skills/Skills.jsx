@@ -90,7 +90,7 @@ const pillarCardVariants = {
 
 const STATS = [
   { num: '05+', title: 'Engineered Systems', desc: 'Enterprise Web, AI Vision, BGP Routing & WebGIS' },
-  { num: '03+', title: 'Years Technical Focus', desc: 'Continuous architecture & system deployment' },
+  { num: '02+', title: 'Years Technical Focus', desc: 'Continuous architecture & system deployment' },
   { num: '25+', title: 'Core Tech Modules', desc: 'Laravel, Python, YOLOv8, PyTorch, Cisco, Leaflet' },
   { num: '95%', title: 'Target Reliability', desc: '96% ACID integrity & sub-35ms inference' },
 ]
