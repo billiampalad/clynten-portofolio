@@ -333,5 +333,6 @@ export const PROJECTS_DATA = [
       'Real-Time Knowledge Base CRUD (Pests, Diseases, Symptoms & IF-THEN Rules)',
       'CLI Inference Scenario Testing Command (php artisan pakar:uji)',
     ],
+    github: 'https://github.com/billiampalad/sistem-pakar.git',
   },
 ]
